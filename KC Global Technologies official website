@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<title>KC Global Technologies</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif;line-height:1.6}
+header{padding:22px 7%;border-bottom:1px solid #333}
+.logo{font-size:21px;font-weight:bold}
+.logo span,h1 span{color:#d7ad55}
+.hero{padding:100px 7%;background:linear-gradient(120deg,#101010,#282116)}
+.label{color:#d7ad55;letter-spacing:3px}
+h1{font-size:clamp(40px,8vw,72px);line-height:1.1}
+p{color:#c5c5c5}
+button{background:#d7ad55;border:0;padding:15px 25px;font-weight:bold;cursor:pointer}
+section{padding:65px 7%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#1d1d1d;border:1px solid #444;padding:25px;border-radius:8px}
+.card h3{color:#d7ad55}
+footer{padding:30px 7%;border-top:1px solid #333;color:#aaa}
+a{color:inherit}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">KC <span>GLOBAL</span> TECHNOLOGIES</div>
+</header>
+
+<main>
+<section class="hero">
+<div class="label">INNOVATION WITHOUT BORDERS</div>
+<h1>The Future Should Be <span>Accessible to Everyone.</span></h1>
+<p>Discover opportunities, develop your skills and build your future with KC Global Technologies.</p>
+<a href="#opportunities"><button>EXPLORE OPPORTUNITIES</button></a>
+</section>
+
+<section>
+<h2>Our Mission</h2>
+<p>We believe opportunities should not depend on how much money someone has. Our mission is to use technology to create opportunities, solve problems and empower humanity.</p>
+</section>
+
+<section id="opportunities">
+<h2>KC Opportunity Hub</h2>
+<p>Our first major digital platform.</p>
+<div class="grid">
+<div class="card"><h3>🎓 Scholarships</h3><p>Discover educational funding opportunities.</p></div>
+<div class="card"><h3>💼 Jobs</h3><p>Explore employment and internship opportunities.</p></div>
+<div class="card"><h3>🚀 Grants</h3><p>Discover funding programmes for entrepreneurs.</p></div>
+<div class="card"><h3>📚 Free Learning</h3><p>Find resources to develop professional skills.</p></div>
+<div class="card"><h3>🤖 KC AI</h3><p>Our future AI-powered assistance tools.</p></div>
+<div class="card"><h3>🌍 KC Skills</h3><p>Our future global skills marketplace.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Our Vision</h2>
+<p>Building Opportunities. Empowering Humanity. Shaping Tomorrow.</p>
+</section>
+</main>
+
+<footer>
+<strong>KC GLOBAL TECHNOLOGIES</strong>
+<p>Innovation Without Borders.</p>
+<p>© 2026 KC Global Technologies.</p>
+</footer>
+
+</body>
+</html>
