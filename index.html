@@ -3,86 +3,260 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>KC Global Technologies</title>
+<title>KC Global Technologies | Innovation Without Borders</title>
+
 <style>
-body {
+* {
   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
   font-family: Arial, sans-serif;
   background: #080d18;
-  color: white;
-  text-align: center;
-}
-header {
-  padding: 25px;
-  background: #101a2d;
-}
-.logo {
-  font-size: 28px;
-  font-weight: bold;
-  color: #d4af37;
-}
-.hero {
-  padding: 100px 20px;
-}
-h1 {
-  font-size: 38px;
-}
-p {
-  color: #b8c2d1;
+  color: #ffffff;
   line-height: 1.7;
 }
-button {
-  background: #d4af37;
-  border: none;
-  padding: 15px 30px;
-  border-radius: 5px;
+
+header {
+  background: #101a2d;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #d4af37;
+  font-size: 23px;
   font-weight: bold;
 }
-section {
-  padding: 40px 20px;
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 14px;
 }
-footer {
-  padding: 25px;
+
+nav a:hover {
+  color: #d4af37;
+}
+
+.hero {
+  padding: 110px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #080d18, #14213b);
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #d4af37;
+}
+
+.hero p {
+  color: #b8c2d1;
+  max-width: 650px;
+  margin: 0 auto 30px;
+}
+
+.btn {
+  display: inline-block;
+  background: #d4af37;
+  color: #080d18;
+  padding: 13px 28px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+section {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+section h2 {
+  color: #d4af37;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.description {
+  max-width: 750px;
+  margin: auto;
+  color: #b8c2d1;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.card {
   background: #101a2d;
+  border: 1px solid #263653;
+  padding: 28px;
+  border-radius: 10px;
+}
+
+.card h3 {
+  color: #d4af37;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: #b8c2d1;
+  font-size: 14px;
+}
+
+.status {
+  color: #d4af37;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+#contact {
+  background: #101a2d;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
   color: #aaa;
+  font-size: 13px;
+}
+
+@media(max-width: 600px) {
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  header {
+    justify-content: center;
+    gap: 15px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">KC GLOBAL TECHNOLOGIES</div>
+  <div class="logo">KC GLOBAL TECHNOLOGIES</div>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
 <div class="hero">
-<h1>Technology Without Limits.</h1>
-<p>Welcome to KC Global Technologies.<br>
-Building innovative digital experiences for a connected world.</p>
-<button onclick="document.getElementById('contact').scrollIntoView()">
-CONTACT US
-</button>
+  <h1>Innovation <span>Without Borders.</span></h1>
+
+  <p>
+    Building digital solutions that connect people,
+    create opportunities and empower a better future.
+  </p>
+
+  <a class="btn" href="#projects">Explore Our Vision</a>
 </div>
 
-<section>
-<h2>Who We Are</h2>
-<p>KC Global Technologies is focused on innovation,
-technology and creating digital solutions for the future.</p>
+<section id="about">
+  <h2>Who We Are</h2>
+
+  <p class="description">
+    KC Global Technologies is an emerging technology company
+    focused on innovation, digital solutions and expanding
+    access to opportunities around the world.
+  </p>
+</section>
+
+<section id="projects">
+  <h2>Our First Initiative</h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>KC Opportunity Hub</h3>
+
+      <p>
+        An initiative designed to help people discover
+        educational opportunities, scholarships, internships,
+        grants and free learning resources.
+      </p>
+
+      <p class="status">Development in progress</p>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>What We Aim to Build</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <h3>Digital Solutions</h3>
+      <p>
+        Building useful digital experiences that address
+        everyday challenges.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Technology Innovation</h3>
+      <p>
+        Exploring creative technology ideas that connect
+        people and businesses.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Opportunity Access</h3>
+      <p>
+        Helping people discover resources for learning,
+        education and career development.
+      </p>
+    </div>
+
+  </div>
 </section>
 
 <section>
-<h2>Our Vision</h2>
-<p>To connect people, businesses and opportunities
-through technology and innovation.</p>
+  <h2>Our Vision</h2>
+
+  <p class="description">
+    To connect people, businesses and opportunities through
+    technology, creativity and innovation — without borders.
+  </p>
 </section>
 
 <section id="contact">
-<h2>Get In Touch</h2>
-<p>Have a project or an idea? Let's connect.</p>
-<p>Email: your-email@example.com</p>
+  <h2>Let's Connect</h2>
+
+  <p class="description">
+    Have an idea, question or potential collaboration?
+    We would love to hear from you.
+  </p>
+
+  <p style="margin-top:20px;color:#d4af37;">
+    Contact information coming soon.
+  </p>
 </section>
 
 <footer>
-© 2026 KC Global Technologies. All Rights Reserved.
+  © 2026 KC Global Technologies.
+  Innovation Without Borders.
 </footer>
 
 </body>
